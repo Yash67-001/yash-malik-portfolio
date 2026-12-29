@@ -307,8 +307,8 @@ section{padding:clamp(var(--s5),6vw,80px) var(--pad);position:relative}
 .ov-frame-wrap{padding:var(--s3) var(--pad) var(--s5)}
 .ov-frame-label{font:700 11px/1 "Space Mono",monospace;letter-spacing:.2em;text-transform:uppercase;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:var(--s2)}
 .ov-frame-label b{color:var(--red)}
-/* every preview stays phone-width and centred, wider frames leave white space around the projects */
-.ov-frame-label,.ov-frame,.frame-fallback{width:100%;max-width:480px;margin-inline:auto}
+/* preview takes the full width of whatever screen it is on, PC, tablet or phone */
+.ov-frame-label,.ov-frame,.frame-fallback{width:100%}
 .ov-frame{border:var(--rule);box-shadow:12px 12px 0 var(--ink);background:#111;height:min(68vh,720px);position:relative}
 .ov-frame iframe{width:100%;height:100%;border:0;display:block;background:#111}
 .frame-fallback{
@@ -323,23 +323,23 @@ section{padding:clamp(var(--s5),6vw,80px) var(--pad);position:relative}
 .ov-nav button small{display:block;font:700 11px/1 "Space Mono",monospace;letter-spacing:.18em;color:var(--red);margin-bottom:var(--s1)}
 .ov-nav button:hover{background:var(--ink);color:var(--paper)}
 .ov-nav .next{text-align:right;border-left:var(--thin)}
-/* on small screens the preview needs every bit of space it can get */
-@media(max-width:900px){
+/* tablet and below, one column and the preview gets the whole display width */
+@media(max-width:1024px){
   .ov-grid{grid-template-columns:1fr}
   .ov-info{border-right:none;border-bottom:var(--thin)}
   .overlay{height:100vh;height:100dvh}
-  .ov-bar .ov-crumb{padding:12px 16px;gap:8px}
-  .ov-close{padding:12px 16px;min-height:48px}
-  .ov-head{padding:16px 16px 0}
+  .ov-bar .ov-crumb{padding:12px 20px;gap:8px}
+  .ov-close{padding:12px 20px;min-height:48px}
+  .ov-head{padding:20px 20px 0}
   .ov-idx{font-size:18px}
   .ov-title{font-size:clamp(34px,11vw,44px)}
   .ov-grid{margin-top:16px}
-  .ov-info{padding:16px}
+  .ov-info{padding:20px}
   .ov-desc{font-size:15px}
   .ov-actions{margin-top:16px}
   .ov-btn{padding:16px;min-height:52px}
-  .ov-frame-wrap{padding:16px 16px 24px}
-  .ov-frame{height:64vh;height:64dvh;border-width:2px;box-shadow:none}
+  .ov-frame-wrap{padding:20px 20px 24px}
+  .ov-frame{height:66vh;height:66dvh;border-width:2px;box-shadow:none}
   .ov-nav button{padding:16px;font-size:17px;min-height:56px}
 }
 @media(max-width:640px){
